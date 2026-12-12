@@ -2,6 +2,7 @@ var path = require('path');
 var webpack = require("webpack");
 module.exports = {
     mode: "production",
+    entry: "./client/index.tsx",
 
     // Enable sourcemaps for debugging webpack's output.
     devtool: "source-map",
@@ -48,7 +49,11 @@ module.exports = {
         "react-dom": "ReactDOM"
     },
     devServer: {
-        contentBase: path.join(__dirname, '/'),
+        static: {
+            directory: path.join(__dirname, '/'),
+        },
+        // only listen on this machine
+        host: 'localhost',
         compress: true,
         port: 8080,
         historyApiFallback: {

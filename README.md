@@ -9,7 +9,7 @@ Currently it does not support any other features.
 
 ## Installation
 
-we assume that you have node >= 8.16 installed.
+we assume that you have node >= 22.15 installed.
 
 we assume that you have npm installed.
 
@@ -32,6 +32,12 @@ in order to start the server:
 ```
 npm run start-server
 ```
+
+By default the server only listens on `127.0.0.1` and only accepts websocket
+connections from the client's origin (`http://localhost:8080`). To change this, set:
+
+- `HOST` - the interface to listen on, e.g. `HOST=0.0.0.0`
+- `ALLOWED_ORIGINS` - a comma-separated list of allowed browser origins
 
 
 ## Client

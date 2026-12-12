@@ -3,41 +3,42 @@
   "version": "1.0.0",
   "description": "this is a usb interface for communicating between usb devices on the server to the client",
   "main": "index.js",
+  "engines": {
+    "node": ">=22.15.0"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start-server": "node server/run.js",
-    "start-client": "webpack-dev-server ./client/index.tsx"
+    "start-client": "webpack serve"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@types/node": "^12.7.2",
-    "blueimp-md5": "^2.11.1",
-    "http": "0.0.0",
-    "node-fetch": "^2.6.0",
-    "node-sass": "^4.12.0",
-    "react": "^16.9.0",
-    "react-dom": "^16.9.0",
-    "sass-loader": "^7.3.1",
-    "usb": "^1.6.0",
-    "websocket": "^1.0.29"
+    "blueimp-md5": "^2.19.0",
+    "node-fetch": "^2.7.0",
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0",
+    "usb": "^2.19.2",
+    "websocket": "^1.0.35"
   },
   "devDependencies": {
-    "@types/chai": "^4.2.0",
-    "@types/mocha": "^5.2.7",
-    "@types/react": "^16.9.2",
-    "@types/react-dom": "^16.9.0",
-    "babel": "^6.23.0",
-    "chai": "^4.2.0",
-    "css-loader": "^3.2.0",
-    "mocha": "^6.2.0",
-    "source-map-loader": "^0.2.4",
-    "style-loader": "^1.0.0",
-    "ts-loader": "^6.0.4",
-    "ts-node": "^8.3.0",
-    "typescript": "^3.5.3",
-    "webpack": "^4.39.2",
-    "webpack-cli": "^3.3.7",
-    "webpack-dev-server": "^3.8.0"
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.0.0",
+    "@types/react": "^16.14.71",
+    "@types/react-dom": "^16.9.25",
+    "chai": "^4.5.0",
+    "css-loader": "^7.1.5",
+    "mocha": "^12.0.3",
+    "sass": "^1.94.0",
+    "sass-loader": "^16.0.0",
+    "source-map-loader": "^5.0.0",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1"
   }
 }

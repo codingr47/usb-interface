@@ -48,7 +48,7 @@ const extractProduct:Function = (line)  => extractByPattern(line, PRODUCT_PATTER
  * and afterwards inserts it into a USBDataset data structure
  */
 export const getUSBDatasetFromUSBDB:Function = () : USBDataset => {
-        return fetch("http://www.linux-usb.org/usb.ids").then ( response => response.text()).then(text => { 
+        return fetch("https://www.linux-usb.org/usb.ids").then ( response => response.text()).then(text => { 
             
             const data:USBDataset = new USBDataset();
             const file_lines:Array<string> = text.split('\n');

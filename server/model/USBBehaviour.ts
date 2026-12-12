@@ -3,7 +3,7 @@ import USBConnectedDevices from "../../common/model/USBConnectedDevices";
 import { USBEvent } from "../../common/model/USBEvents";
 import USBConnectedDevice from "../../common/model/USBConnectedDevice";
 
-const usb = require("usb");
+const { usb } = require("usb");
 
 export class USBBehaviour {
     /**
