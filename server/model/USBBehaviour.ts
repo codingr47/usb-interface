@@ -19,7 +19,7 @@ export class USBBehaviour {
      * @param networkEventBehaviour - a network  wrap function who will be called when event occours
      * @param args - args to be passed to networkEventBehaviour
      */
-    static addEventListener(event:USBEvent, networkEventBehaviour:Function, args:Array<any>) : void {
+    static addEventListener(event:USBEvent, networkEventBehaviour:Function, args:any) : void {
         usb.on(event, (device:any) => {
 	    console.log("event");
             const usbEvent:USBConnectedDevice = USBConnectedDevice.CreateInstanceFromAPI(device);
